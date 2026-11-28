@@ -6,7 +6,7 @@ window.OPENAY_SITE = {
   "releases": [
     {
       "tag": "v0.3.3",
-      "name": "OpenAY Mic 0.3.3",
+      "name": "0.3.3",
       "date": "2026-11-05",
       "latest": true,
       "prerelease": false,
@@ -113,7 +113,7 @@ window.OPENAY_SITE = {
     },
     {
       "tag": "v0.3.0",
-      "name": "OpenAY Mic 0.3.0",
+      "name": "0.3.0",
       "date": "2026-10-30",
       "latest": false,
       "prerelease": false,
@@ -180,7 +180,7 @@ window.OPENAY_SITE = {
     },
     {
       "tag": "v0.2.0",
-      "name": "v0.2.0 — Windows client, adaptive jitter, measurement kit",
+      "name": "v0.2.0",
       "date": "2026-10-27",
       "latest": false,
       "prerelease": false,
